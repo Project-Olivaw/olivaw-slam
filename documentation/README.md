@@ -22,6 +22,7 @@ confidently.
 | [10 — Testing & benchmarks](10-testing-and-benchmarks.md) | the test strategy, the fixtures, and how to run everything |
 | [11 — Pitfalls & lessons learned](11-pitfalls-and-lessons.md) | **the highest-value file** — every trap we hit, with symptom → cause → fix |
 | [12 — Roadmap & beating slam_toolbox](12-roadmap.md) | known gaps, future work, and where this can genuinely exceed the incumbent |
+| [Related papers and projects](../docs/papers/README.md) | which papers and open-source projects to read before working on any of the above |
 
 ## Quick orientation
 
